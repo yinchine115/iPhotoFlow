@@ -1,0 +1,3 @@
+User-agent: *
+Allow: *
+Sitemap: https://iphotoflow.getlifescheduler.com/sitemap.xml
