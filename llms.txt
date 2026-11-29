@@ -1,0 +1,4 @@
+# iPhotoFlow
+Windows 上离线导出 iPhone 原画质照片的工具，USB 直连，不上传任何数据。
+支持 HEIC/JPEG/PNG/WebP，可剥离 GPS 信息，免费试用，终身 $9.99。
+官网：https://iphotoflow.getlifescheduler.com/
