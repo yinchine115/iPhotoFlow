@@ -1,4 +1,28 @@
 # iPhotoFlow
-Windows 上离线导出 iPhone 原画质照片的工具，USB 直连，不上传任何数据。
-支持 HEIC/JPEG/PNG/WebP，可剥离 GPS 信息，免费试用，终身 $9.99。
-官网：https://iphotoflow.getlifescheduler.com/
+
+> iPhotoFlow is a fast, fully offline photo exporter for iPhone users on Windows 10/11. It pulls photos from an iPhone over a USB cable, preserves original image quality, and strips GPS/location metadata before sharing — with no internet connection and no cloud upload at any stage.
+
+iPhotoFlow is a desktop application, not a web service: photos never leave the local machine. It runs portable with no administrator rights required, and needs no internet connection after activation. The free trial allows exporting up to 50 photos; a lifetime license is a one-time $9.99 payment with no subscription.
+
+## Key Facts
+
+- Platforms: Windows 10 and Windows 11 (desktop app, no web version)
+- Connection: USB cable to iPhone, no Wi-Fi or cloud sync required
+- Input formats: HEIC, JPEG, PNG, WebP — exported without quality loss
+- EXIF handling: removes GPS/location data while keeping camera parameters such as shutter, ISO, and lens info
+- Performance: multi-threaded decoding, handles thousands of photos in one batch
+- Languages: English, 中文, 日本語, 繁體中文
+- Privacy: fully offline, no photo upload, no telemetry
+- Pricing: free trial up to 50 photos; lifetime license $9.99 one-time
+- Third-party components: Qt (LGPLv3), libheif (LGPLv3), libexif (LGPLv2.1)
+
+## Official Links
+
+- [iPhotoFlow official website](https://iphotoflow.getlifescheduler.com/): product overview, features, download, and purchase instructions
+- [Download from GitHub Releases](https://github.com/yinchine115/iPhotoFlow/releases): latest Windows builds, free trial download
+- [GitHub repository](https://github.com/yinchine115/iPhotoFlow): source repository and release history
+
+## Optional
+
+- [Privacy Policy](https://iphotoflow.getlifescheduler.com/privacy): how data is handled
+- [Terms of Service](https://iphotoflow.getlifescheduler.com/terms): license terms and refund policy
