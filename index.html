@@ -15,6 +15,8 @@
     .btn:hover { background: #0077ed; text-decoration: none; color: white; }
     .price { font-size: 1.5em; font-weight: bold; color: #24292e; }
     .note { background: #fffbdd; padding: 10px; border-left: 4px solid #ffd33d; margin: 15px 0; }
+    .new { display: inline-block; background: #2da44e; color: #fff; font-size: 0.7em; font-weight: bold;
+           padding: 2px 7px; border-radius: 10px; vertical-align: middle; margin-left: 6px; }
     .screenshot { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin: 20px 0; }
   </style>
 </head>
@@ -28,11 +30,23 @@
   <h2>Features</h2>
   <ul>
     <li><strong>Original Quality:</strong> Export HEIC, JPEG, PNG, and WebP without losing quality.</li>
+    <li><strong>Export to PDF <span class="new">NEW</span>:</strong> Combine selected photos into a single PDF — one photo per page, or contact-sheet layout. Great for printing, sharing albums, and archiving.</li>
     <li><strong>EXIF Privacy (GPS Removal):</strong> Strip GPS/location data while perfectly keeping camera parameters (perfect for social media).</li>
     <li><strong>Blazing Fast:</strong> Multi-threaded decoding instantly loads and exports thousands of photos.</li>
     <li><strong>Multi-language Support:</strong> EN / 中文 / 日本語 / 繁體中文.</li>
     <li><strong>Portable &amp; Offline:</strong> No admin rights required. No internet connection needed after activation.</li>
   </ul>
+
+  <h2>Export to PDF <span class="new">NEW</span></h2>
+  <p>iPhotoFlow can now render your selected iPhone photos directly into a PDF file, with no extra software and no internet required.</p>
+  <ul>
+    <li><strong>Single output file:</strong> hundreds of photos merged into one PDF, ready to print or send.</li>
+    <li><strong>Layout options:</strong> one photo per page (fit / fill) or multi-photo contact sheet (2&times;2, 3&times;3).</li>
+    <li><strong>Page setup:</strong> A4 / Letter, portrait or landscape, auto-rotation to match the photo.</li>
+    <li><strong>Quality control:</strong> choose compression level to balance file size and image quality.</li>
+    <li><strong>Privacy preserved:</strong> the GPS-stripping option also applies to PDF output.</li>
+  </ul>
+  <p><strong>How to use:</strong> select photos &rarr; click <strong>Export</strong> &rarr; choose <strong>PDF</strong> as the output format &rarr; pick layout &amp; page size &rarr; start export.</p>
 
   <h2>Download</h2>
   <p>Get the latest version from <a href="https://github.com/yinchine115/iPhotoFlow/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>.</p>
@@ -40,7 +54,7 @@
 
   <h2>Purchase</h2>
   <p class="price">Lifetime License — $9.99 (one-time payment)</p>
-  <p style="color:#586069;margin-top:4px;">Unlimited photo exports · EXIF/GPS removal · Free updates · Offline activation · Windows 10/11</p>
+  <p style="color:#586069;margin-top:4px;">Unlimited photo exports · PDF export · EXIF/GPS removal · Free updates · Offline activation · Windows 10/11</p>
 
   <!-- TODO: 把下面两个链接里的 prod_XXXX 换成 Creem 后台 Products → iPhoneFlow → Copy link 拿到的真实链接 -->
   <a class="btn" href="https://www.creem.io/payment/prod_XXXX" target="_blank" rel="noopener noreferrer">Buy Now – $9.99</a>
@@ -58,7 +72,7 @@
   </div>
 
   <h2>Free Trial</h2>
-  <p>Every user gets a <strong>50 photos export limit</strong>. No credit card required. Activate anytime before you run out of quota.</p>
+  <p>Every user gets a <strong>50 photos export limit</strong> (PDF pages count toward the same quota). No credit card required. Activate anytime before you run out of quota.</p>
 
   <h2>Contact</h2>
   <p>Email: <a href="mailto:yinchine2019@gmail.com">yinchine2019@gmail.com</a></p>
@@ -71,7 +85,8 @@
     <strong>Third-Party Software:</strong> This software dynamically links to 
     <a href="https://www.qt.io/" target="_blank" rel="noopener">Qt</a> (LGPLv3), 
     <a href="https://github.com/strukturag/libheif" target="_blank" rel="noopener">libheif</a> (LGPLv3), 
-    and <a href="https://github.com/libexif/libexif" target="_blank" rel="noopener">libexif</a> (LGPLv2.1). 
+    <a href="https://github.com/libexif/libexif" target="_blank" rel="noopener">libexif</a> (LGPLv2.1),
+    and uses <a href="https://github.com/LibrePDF/OpenPDF" target="_blank" rel="noopener">OpenPDF</a> / <a href="https://github.com/itext/itext7" target="_blank" rel="noopener">iText</a>-style PDF rendering (AGPL/MPL) for PDF export.
     Full license texts are included in the <strong>licenses/</strong> folder of the installation package.
   </div>
 
