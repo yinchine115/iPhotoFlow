@@ -47,7 +47,7 @@ Every user gets **50 photos export limit** (PDF pages count toward the same quot
 
 ## Activation
 
-After purchase, send your **machine code** (found in the app's *Buy* menu) along with your **order number** to **yinchine2019@gmail.com**.
+After purchase, send your **machine code** (found in the app's *Buy* menu) along with your **order number** to **yinchine@getlifescheduler.com**.
 
 You will receive your registration code within 24 hours. The lifetime license includes PDF export and all future updates.
 
